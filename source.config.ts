@@ -6,7 +6,7 @@ import {
 } from 'fumadocs-mdx/config';
 
 export const docs = defineDocs({
-  dir: 'content/docs',
+  dir: 'content',
   docs: {
     schema: frontmatterSchema,
   },

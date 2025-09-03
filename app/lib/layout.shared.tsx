@@ -39,11 +39,11 @@ export function baseOptions(): BaseLayoutProps {
       ),
     },
     links: [
-      {
-        text: 'Documentation',
-        url: '/docs',
-        active: 'nested-url',
-      },
+      // {
+      //   text: 'Documentation',
+      //   url: '/',
+      //   active: 'nested-url',
+      // },
     ],
     githubUrl: 'https://github.com/UsageHQ/ai-ux',
   };
