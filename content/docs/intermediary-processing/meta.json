@@ -1,0 +1,10 @@
+{
+  "title": "Intermediary Processing",
+  "icon": "Loader",
+  "pages": [
+    "indeterminate-progress",
+    "determinate-progress",
+    "interactive-indicators",
+    "context-enrichment"
+  ]
+}

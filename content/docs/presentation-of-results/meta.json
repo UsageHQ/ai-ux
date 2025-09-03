@@ -1,0 +1,12 @@
+{
+  "title": "Presentation of Results",
+  "icon": "Presentation",
+  "pages": [
+    "streaming-results",
+    "progressive-render",
+    "gen-structured-data",
+    "gen-multiple-results",
+    "predictive-and-autocomplete-patterns",
+    "user-feedback"
+  ]
+}

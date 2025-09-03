@@ -1,0 +1,9 @@
+{
+  "title": "Version Control",
+  "icon": "GitBranch",
+  "pages": [
+    "new-tree",
+    "single-branch-tree",
+    "multi-branch-tree"
+  ]
+}

@@ -1,6 +1,6 @@
 'use client';
 
-import { Callout } from 'nextra/components';
+import { Callout } from 'fumadocs-ui/components/callout';
 import { Crisp } from 'crisp-sdk-web';
 import React from 'react';
 

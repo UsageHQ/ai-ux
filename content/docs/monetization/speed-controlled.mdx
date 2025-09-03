@@ -1,0 +1,140 @@
+---
+title: Speed-Based Monetization Tiers
+description: Offer different processing speeds as monetization tiers while maintaining transparency
+---
+
+import { SampleUI } from '@components/sample-ui';
+import Runway from '@assets/placeholder.webp';
+import ElevenLabs from '@assets/placeholder.webp';
+
+# Speed-Based Monetization Tiers
+
+<br />
+<div className='w-full grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-8'>
+  <SampleUI
+    src={Runway}
+    appName='Runway ML'
+    desc='Runway offers different processing speeds for video generation, with faster options available for paid users. The interface clearly shows estimated processing times for each tier.'
+    productUrl='https://runwayml.com/'
+  />
+  <SampleUI
+    src={ElevenLabs}
+    appName='ElevenLabs'
+    desc='ElevenLabs provides speed tiers for voice generation, with premium users getting faster processing and priority queue access. The interface shows queue position and estimated wait times.'
+    productUrl='https://elevenlabs.io/'
+  />
+</div>
+
+<br />
+
+<div className="bg-neutral-100 dark:bg-neutral-800 px-16 py-10 border">
+  **Problem**: AI processing can be resource-intensive and time-consuming. Users have different speed requirements - some need immediate results while others are willing to wait for lower costs. A one-size-fits-all approach doesn't optimize for different user segments.
+
+  **Example**: A content creator needs AI-generated images immediately for a live stream, while a student working on a project can wait longer for budget-friendly processing.
+
+  **Usage**: Ideal for AI services with variable processing times, such as image generation, video processing, large model inference, or batch operations.
+</div>
+
+---
+
+## Solution
+
+Speed-based tiers allow users to choose between cost and convenience while providing sustainable monetization. Key components include:
+
+### Transparent Speed Options
+- **Clear Time Estimates**: Show expected processing time for each tier
+- **Queue Position**: Display current position in processing queue
+- **Real-time Updates**: Update estimates as queue conditions change
+- **Historical Performance**: Show average processing times over time
+
+### Flexible Tier Structure
+- **Multiple Speed Levels**: Offer 2-4 distinct speed tiers
+- **Priority Queue Access**: Paid users get faster processing
+- **Burst Capacity**: Allow temporary speed upgrades
+- **Bulk Processing Options**: Special rates for large batch jobs
+
+### User-Friendly Pricing
+- **Value Communication**: Clearly explain what users get at each tier
+- **Fair Fallback**: Free users still get reasonable service
+- **Upgrade Incentives**: Show time savings from premium tiers
+- **Flexible Switching**: Allow users to change tiers per request
+
+## Implementation Patterns
+
+### Tiered Speed Structure
+```
+🎆 Priority (Premium)
+• Processing starts immediately
+• Dedicated compute resources  
+• Estimated time: 30 seconds
+• Cost: 5 credits
+
+⚡ Fast (Standard)
+• Low-latency processing
+• Shared compute pool
+• Estimated time: 2-5 minutes
+• Cost: 3 credits
+
+🐢 Standard (Free)
+• Best-effort processing
+• Queue during peak times
+• Estimated time: 5-15 minutes  
+• Cost: 1 credit
+```
+
+### Queue Visibility
+```
+Your request: Position #23 in queue
+Estimated wait: 8 minutes
+
+⬆️ Upgrade to Fast tier?
+• Skip to position #3
+• Estimated wait: 2 minutes
+• Additional cost: +2 credits
+```
+
+### Dynamic Pricing
+```
+Current load: High demand
+
+🔴 Priority: 6 credits (+1 surge)
+🟡 Fast: 3 credits (normal)
+🟢 Standard: 1 credit (normal)
+
+Surge pricing ends in ~30 minutes
+```
+
+## Rationale
+
+Speed-based monetization creates value for different user segments while optimizing resource utilization:
+
+### Business Benefits
+- **Revenue Optimization**: Capture value from time-sensitive users
+- **Resource Efficiency**: Balance load across different processing queues
+- **User Segmentation**: Serve both casual and professional users effectively
+- **Capacity Management**: Use pricing to manage demand during peak times
+
+### User Value Propositions
+- **Choice and Control**: Users select the speed/cost balance that fits their needs
+- **Fair Access**: Free users still get service, just at lower priority
+- **Predictable Costs**: Clear pricing for different service levels
+- **Scalable Usage**: Can upgrade speed for urgent requests
+
+### Technical Considerations
+
+1. **Queue Management**: Implement fair scheduling across speed tiers
+2. **Load Balancing**: Distribute processing efficiently across resources
+3. **SLA Definition**: Set clear expectations for each speed tier
+4. **Monitoring**: Track performance to maintain advertised speeds
+5. **Graceful Degradation**: Handle capacity issues transparently
+
+### Best Practices
+
+1. **Communicate Clearly**: Show exactly what users get at each tier
+2. **Deliver on Promises**: Maintain advertised processing speeds consistently  
+3. **Provide Fallbacks**: Ensure free tier still offers reasonable experience
+4. **Enable Upgrades**: Make it easy to switch to faster tiers mid-request
+5. **Show Value**: Highlight time savings and productivity benefits
+6. **Be Fair**: Don't artificially slow down free tiers beyond resource constraints
+
+Speed-based monetization, when implemented thoughtfully, can provide sustainable revenue while serving users with diverse needs and budget constraints. The key is maintaining transparency and delivering genuine value at each tier.

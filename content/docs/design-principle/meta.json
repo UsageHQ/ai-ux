@@ -1,0 +1,10 @@
+{
+  "title": "Design Principles",
+  "icon": "Compass",
+  "pages": [
+    "accessibility",
+    "usability", 
+    "ethical-consideration",
+    "best-practices"
+  ]
+}

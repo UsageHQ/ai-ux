@@ -1,0 +1,117 @@
+---
+title: Budget Controls and Spending Limits
+description: Provide users with spending limits and budget management tools to prevent unexpected charges
+---
+
+import { SampleUI } from '@components/sample-ui';
+import AWS from '@assets/placeholder.webp';
+import GoogleCloud from '@assets/placeholder.webp';
+
+# Budget Controls and Spending Limits
+
+<br />
+<div className='w-full grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-8'>
+  <SampleUI
+    src={AWS}
+    appName='AWS Budgets'
+    desc='AWS provides comprehensive budget controls with alerts at different spending thresholds. Users can set daily, weekly, or monthly budgets with automatic notifications and optional spending limits.'
+    productUrl='https://aws.amazon.com/aws-cost-management/aws-budgets/'
+  />
+  <SampleUI
+    src={GoogleCloud}
+    appName='Google Cloud'
+    desc='Google Cloud offers budget alerts and spending controls that help users avoid unexpected charges. The system provides warnings at configurable thresholds and can automatically stop services when limits are reached.'
+    productUrl='https://cloud.google.com/billing/docs/how-to/budgets'
+  />
+</div>
+
+<br />
+
+<div className="bg-neutral-100 dark:bg-neutral-800 px-16 py-10 border">
+  **Problem**: Users need protection from unexpected large bills when using AI services, especially those with variable or unpredictable costs. Without proper budget controls, users may face bill shock or avoid using AI features altogether.
+
+  **Example**: A developer accidentally runs an AI training job with expensive parameters overnight, resulting in hundreds of dollars in charges. Budget controls could have prevented this by stopping the job at a predefined limit.
+
+  **Usage**: Critical for any AI service with variable pricing, particularly those used by individual developers, small teams, or organizations with strict budget constraints.
+</div>
+
+---
+
+## Solution
+
+Budget controls give users confidence to explore AI features while protecting them from excessive charges. Effective implementations include:
+
+### Proactive Budget Management
+- **Flexible Budget Periods**: Support daily, weekly, monthly, and custom budget periods
+- **Multiple Alert Thresholds**: Set warnings at 50%, 75%, 90%, and 100% of budget
+- **Soft vs Hard Limits**: Option to warn users or automatically stop services
+- **Budget Categories**: Separate limits for different types of AI operations
+
+### User-Friendly Interfaces
+- **Easy Setup**: Simple budget creation with recommended amounts
+- **Visual Indicators**: Progress bars and charts showing budget usage
+- **Spending Forecasts**: Predict when budget will be exhausted based on current usage
+- **Historical Analysis**: Show past budget performance and spending patterns
+
+### Smart Alerting System
+- **Multiple Channels**: Notifications via email, SMS, in-app, and API webhooks
+- **Actionable Alerts**: Include options to increase budget or pause services
+- **Customizable Timing**: Choose alert frequency to avoid notification fatigue
+- **Team Notifications**: Alert multiple stakeholders for organizational budgets
+
+## Implementation Patterns
+
+### Soft Budget Limits
+```
+User approaches 75% of budget:
+↓
+Show warning with options:
+• Continue with current budget
+• Increase budget limit  
+• Set stricter controls
+```
+
+### Hard Budget Limits  
+```
+User reaches 100% of budget:
+↓
+Automatically pause services:
+• Clear notification of stoppage
+• Easy option to increase budget
+• Preserve work/progress where possible
+```
+
+### Progressive Warnings
+```
+50% → Gentle notification
+75% → More prominent warning
+90% → Urgent alert with action required
+100% → Service limitation or stoppage
+```
+
+## Rationale
+
+Budget controls build trust and encourage AI adoption by addressing key user concerns:
+
+### Risk Mitigation
+- **Prevent Bill Shock**: Users can't accidentally incur massive charges
+- **Enable Experimentation**: Confidence to try new features within safe limits
+- **Organizational Control**: Teams can allocate AI spending across projects
+- **Compliance**: Meet internal financial controls and approval processes
+
+### User Experience Benefits
+- **Peace of Mind**: Focus on value creation rather than cost anxiety
+- **Predictable Spending**: Align AI costs with business planning cycles
+- **Educational Value**: Learn usage patterns and optimize spending over time
+- **Professional Use**: Enable AI adoption in cost-sensitive environments
+
+### Best Practices
+
+1. **Default to Safe**: Suggest conservative initial budgets for new users
+2. **Make Adjustment Easy**: Simple process to modify budgets as needs change
+3. **Provide Context**: Help users understand what different budget levels enable
+4. **Offer Guidance**: Recommend budget amounts based on intended use cases
+5. **Preserve Work**: When stopping services, save progress and provide clear recovery options
+6. **Communicate Clearly**: Explain exactly what happens when budgets are exceeded
+
+By implementing thoughtful budget controls, AI services can expand their user base to include cost-conscious individuals and organizations while building trust through financial transparency and user protection.

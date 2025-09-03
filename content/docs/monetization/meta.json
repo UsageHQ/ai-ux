@@ -1,0 +1,9 @@
+{
+  "title": "Monetization",
+  "icon": "CreditCard",
+  "pages": [
+    "credit-based-monetization",
+    "budget-cap",
+    "speed-controlled"
+  ]
+}

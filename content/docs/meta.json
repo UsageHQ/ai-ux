@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "---Overview---",
+    "index",
+    "---Main Generative Loop---",
+    "getting-context",
+    "intermediary-processing", 
+    "presentation-of-results",
+    "---Supportive Flow---",
+    "version-control",
+    "usage-control",
+    "monetization",
+    "---More---",
+    "about-usage-so",
+    "how-to-reach-us"
+  ]
+}

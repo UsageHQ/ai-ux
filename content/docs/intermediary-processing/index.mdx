@@ -1,0 +1,68 @@
+---
+title: Intermediary Processing
+description: Keep users engaged as the AI analyzes and processes data
+---
+
+import { Cards, Card } from 'fumadocs-ui/components/card';
+import { Loader, Timer, Interaction, Globe } from '@components/icons';
+import { IntroCard } from '@components/intro-card';
+import Indeterminate from '@assets/canva-progress.webp';
+import Determinate from '@assets/midjourney-progress.webp';
+import Interactive from '@assets/chatgpt-interactiveprogress.webp';
+import Enrichment from '@assets/chatgpt-enrichcontext.webp';
+
+import { Promotion } from '@components/promotion';
+
+# Intermediary Processing
+
+**Enhancing user experience during AI's processing time through engaging and informative feedback.**
+
+Intermediary processing is a critical phase where AI analyzes user input and prepares responses. Managing user expectations during this period is essential for maintaining engagement and satisfaction. This category includes patterns designed to provide feedback that keeps users informed and involved:
+
+<div className='w-full grid grid-cols-1 lg:grid-cols-2 gap-6 py-8'>
+  {[
+    {
+      title: 'Display Waiting Indicator in Indeterminate Progress',
+      description:
+        'Utilizes visual cues to indicate that the AI is processing, without specifying completion time, maintaining user engagement during uncertain wait times.',
+      image: Indeterminate,
+      href: '/intermediary-processing/indeterminate-progress',
+    },
+    {
+      title: 'Show Detailed Information in Determinate Progress',
+      description:
+        'Provides users with detailed progress updates, offering a clearer expectation of wait times and enhancing transparency.',
+      image: Determinate,
+      href: '/intermediary-processing/determinate-progress',
+    },
+    {
+      title: 'Interactive Indicators',
+      description:
+        'Incorporates interactive elements within progress indicators, allowing users to engage with the application even as they wait.',
+      image: Interactive,
+      href: '/intermediary-processing/interactive-indicators',
+    },
+    {
+      title: 'Enrich Context by Connecting to External Source',
+      description:
+        'Expands the AI’s understanding by integrating information from external sources, enriching the processing phase and improving outcome relevance.',
+      image: Enrichment,
+      href: '/intermediary-processing/context-enrichment',
+    },
+  ].map((pattern, index) => (
+    <IntroCard
+      key={index}
+      title={pattern.title}
+      description={pattern.description}
+      image={pattern.image}
+      href={pattern.href}
+    />
+  ))}
+</div>
+
+<Promotion>
+  <strong>Looking to enhance AI processing feedback?</strong>
+  Dive into our collection to explore effective intermediary processing techniques.
+</Promotion>
+
+Maintaining user engagement during AI processing is pivotal. These intermediary processing patterns ensure that users remain informed, engaged, and satisfied, ultimately enhancing the user experience and trust in AI-driven applications.

@@ -1,0 +1,86 @@
+---
+title: Credit-Based Monetization
+description: Implement transparent credit systems that give users control over their AI usage and spending
+---
+
+import { SampleUI } from '@components/sample-ui';
+import OpenAI from '@assets/placeholder.webp';
+import Anthropic from '@assets/placeholder.webp';
+
+# Credit-Based Monetization
+
+<br />
+<div className='w-full grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-8'>
+  <SampleUI
+    src={OpenAI}
+    appName='OpenAI'
+    desc='OpenAI displays remaining credits prominently and shows cost per API call. Users can see exactly how much each request costs and track their usage in real-time.'
+    productUrl='https://platform.openai.com/'
+  />
+  <SampleUI
+    src={Anthropic}
+    appName='Anthropic'
+    desc='Anthropic Claude provides clear credit balance display and usage tracking. The interface shows cost per message and remaining balance to help users manage their spending.'
+    productUrl='https://console.anthropic.com/'
+  />
+</div>
+
+<br />
+
+<div className="bg-neutral-100 dark:bg-neutral-800 px-16 py-10 border">
+  **Problem**: Users need clear visibility and control over their AI usage costs. Without transparent credit systems, users may experience bill shock or avoid using AI features due to uncertainty about costs.
+
+  **Example**: A user wants to try an AI writing assistant but is hesitant because they don't know how much each request will cost or when they'll run out of credits.
+
+  **Usage**: Essential for any pay-per-use AI service, especially those with variable costs based on input length, complexity, or processing time.
+</div>
+
+---
+
+## Solution
+
+Credit-based monetization provides users with clear, predictable pricing while giving them control over their spending. Key components include:
+
+### Transparent Credit Display
+- **Prominent Balance**: Show current credit balance in a easily visible location
+- **Cost Per Action**: Display the cost of each AI operation before execution
+- **Usage History**: Provide detailed logs of credit consumption over time
+- **Remaining Estimates**: Show approximately how many operations are possible with remaining credits
+
+### Flexible Credit Management
+- **Multiple Purchase Options**: Offer various credit packages to suit different usage patterns
+- **Auto-Recharge**: Allow users to set up automatic credit purchases when balance gets low
+- **Bulk Discounts**: Provide better rates for larger credit purchases
+- **Rollover Policies**: Clear communication about credit expiration and rollover rules
+
+### User-Friendly Interfaces
+- **Pre-Purchase Estimates**: Show estimated cost before starting expensive operations
+- **Low Balance Warnings**: Alert users when credits are running low
+- **Easy Top-Up**: Streamlined process for purchasing additional credits
+- **Usage Analytics**: Help users understand their consumption patterns
+
+## Rationale
+
+Credit-based monetization systems offer several advantages for both users and providers:
+
+### For Users
+- **Predictable Costs**: Know exactly what each operation will cost
+- **Budget Control**: Set spending limits and avoid unexpected charges  
+- **Value Transparency**: Clear connection between what you pay and what you get
+- **Flexible Usage**: Pay only for what you use without monthly commitments
+
+### For Providers
+- **Revenue Predictability**: Users pre-pay for services
+- **Reduced Churn**: Clear pricing reduces billing disputes
+- **Upsell Opportunities**: Easy to encourage larger credit purchases
+- **Cost Alignment**: Pricing can reflect actual computational costs
+
+### Implementation Guidelines
+
+1. **Start Simple**: Begin with straightforward per-operation pricing
+2. **Show Value**: Clearly communicate the benefits users receive for each credit spent
+3. **Provide Options**: Offer both small and large credit packages
+4. **Enable Tracking**: Give users detailed visibility into their usage patterns
+5. **Communicate Clearly**: Ensure all pricing and policies are transparent and easy to understand
+
+By implementing thoughtful credit-based systems, AI products can build trust with users while creating sustainable revenue models that scale with usage.

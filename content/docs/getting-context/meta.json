@@ -1,0 +1,11 @@
+{
+  "title": "Getting Context",
+  "icon": "MessageSquare",
+  "pages": [
+    "input-from-scratch",
+    "multimedia-context",
+    "select-existing-content", 
+    "select-from-recommendations",
+    "structured-input"
+  ]
+}
