@@ -1,4 +1,4 @@
-import { Callout } from 'nextra/components';
+import { Callout } from 'fumadocs-ui/components/callout';
 import { Crisp } from 'crisp-sdk-web';
 import { Promotion } from './promotion';
 import React from 'react';
