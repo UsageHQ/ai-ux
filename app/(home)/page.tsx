@@ -5,12 +5,12 @@ export default function HomePage() {
   return (
     <main className="flex flex-col min-h-screen">
       {/* Hero Section */}
-      <section className="relative px-6 lg:px-8 py-24 sm:py-32 bg-gradient-to-b from-background to-muted/20">
+      <section className="relative px-6 lg:px-8 py-24 sm:py-32 bg-gradient-to-b from-background via-background to-muted/30 dark:to-muted/10">
         <div className="mx-auto max-w-7xl">
           <div className="text-center">
-            <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">
+            <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-6xl">
               AI Product UX Patterns
-              <span className="text-primary"> Collection</span>
+              <span className="bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent"> Collection</span>
             </h1>
             <p className="mt-6 text-lg leading-8 text-muted-foreground max-w-3xl mx-auto">
               An opensource collection of popular UX patterns for AI products. 
@@ -42,7 +42,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl lg:text-center">
             <h2 className="text-base font-semibold leading-7 text-primary">Comprehensive Patterns</h2>
-            <p className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+            <p className="mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Everything you need for AI UX design
             </p>
             <p className="mt-6 text-lg leading-8 text-muted-foreground">
@@ -96,48 +96,60 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Supporting Blocks Section */}
-      <section className="py-24 sm:py-32 bg-muted/20">
+      {/* Supporting Flows Section */}
+      <section className="py-24 sm:py-32 bg-muted/20 dark:bg-muted/5 border-y border-border/10">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl lg:max-w-none">
-            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
-              Supportive Blocks for Scaling
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Supportive Flows for Scaling
             </h2>
             <p className="mt-6 text-lg leading-8 text-muted-foreground">
-              Beyond the primary AI interaction sequence, we provide key supportive blocks that are vital in scaling 
+              Beyond the primary AI interaction sequence, we provide key supportive flows that are vital in scaling 
               and enhancing AI-powered products.
             </p>
             <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-3">
-              <div className="rounded-lg border bg-card p-6">
-                <h3 className="text-lg font-semibold flex items-center gap-2">
-                  <Code className="h-5 w-5 text-primary" />
-                  Version Control
-                </h3>
-                <p className="mt-3 text-sm text-muted-foreground">
-                  Empower users to manage their interaction history with AI, review and revert to previous states, 
-                  and select preferred outcomes from past iterations.
-                </p>
-              </div>
-              <div className="rounded-lg border bg-card p-6">
-                <h3 className="text-lg font-semibold flex items-center gap-2">
-                  <Users className="h-5 w-5 text-primary" />
-                  Monetization
-                </h3>
-                <p className="mt-3 text-sm text-muted-foreground">
-                  Transform AI technology into a viable business model with integrated monetization strategies 
-                  aligning capabilities with revenue generation.
-                </p>
-              </div>
-              <div className="rounded-lg border bg-card p-6">
-                <h3 className="text-lg font-semibold flex items-center gap-2">
-                  <Book className="h-5 w-5 text-primary" />
-                  Usage Control
-                </h3>
-                <p className="mt-3 text-sm text-muted-foreground">
-                  Oversee the deployment of your AI solutions, ensuring proper usage, managing load, 
-                  and maintaining optimal experience across interactions.
-                </p>
-              </div>
+              <Link href="/docs/version-control" className="block">
+                <div className="rounded-lg border border-border/20 bg-card shadow-sm hover:shadow-md transition-shadow p-6 h-full">
+                  <h3 className="text-lg font-semibold text-card-foreground flex items-center gap-2">
+                    <div className="rounded-md bg-primary/10 p-1.5">
+                      <Code className="h-4 w-4 text-primary" />
+                    </div>
+                    Version Control
+                  </h3>
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    Empower users to manage their interaction history with AI, review and revert to previous states, 
+                    and select preferred outcomes from past iterations.
+                  </p>
+                </div>
+              </Link>
+              <Link href="/docs/monetization" className="block">
+                <div className="rounded-lg border border-border/20 bg-card shadow-sm hover:shadow-md transition-shadow p-6 h-full">
+                  <h3 className="text-lg font-semibold text-card-foreground flex items-center gap-2">
+                    <div className="rounded-md bg-primary/10 p-1.5">
+                      <Users className="h-4 w-4 text-primary" />
+                    </div>
+                    Monetization
+                  </h3>
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    Transform AI technology into a viable business model with integrated monetization strategies 
+                    aligning capabilities with revenue generation.
+                  </p>
+                </div>
+              </Link>
+              <Link href="/docs/usage-control" className="block">
+                <div className="rounded-lg border border-border/20 bg-card shadow-sm hover:shadow-md transition-shadow p-6 h-full">
+                  <h3 className="text-lg font-semibold text-card-foreground flex items-center gap-2">
+                    <div className="rounded-md bg-primary/10 p-1.5">
+                      <Book className="h-4 w-4 text-primary" />
+                    </div>
+                    Usage Control
+                  </h3>
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    Oversee the deployment of your AI solutions, ensuring proper usage, managing load, 
+                    and maintaining optimal experience across interactions.
+                  </p>
+                </div>
+              </Link>
             </div>
           </div>
         </div>
@@ -147,7 +159,7 @@ export default function HomePage() {
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Start Building Better AI Experiences
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-muted-foreground">
