@@ -1,0 +1,12 @@
+name = "ai-ux"
+main = ".open-next/worker.js"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+[[routes]]
+pattern = "ai-ux.rezza.io"
+custom_domain = true

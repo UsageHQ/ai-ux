@@ -114,6 +114,14 @@ jspm_packages/
 # Fumadocs
 .source/
 
+# OpenNext / Cloudflare
+.open-next/
+.wrangler/
+
+# Local tooling
+.bmad-core/
+.claude/
+
 # macOS
 .DS_Store
 
