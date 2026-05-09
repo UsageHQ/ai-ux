@@ -4,6 +4,8 @@ description: We're always looking to connect with our community! If you have any
 ---
 
 import { Promotion } from '@components/promotion';
+import { LinkedInPromotion } from '@components/linkedin-promotion';
+import { MessengerPromotion } from '@components/messenger-promotion';
 
 # How to Reach Us
 
@@ -19,8 +21,10 @@ For real-time discussion, support, and a chance to engage with both our team and
 
 If you're looking for a more immediate way to reach out, our chat option is available! Simply click the button below to start a conversation with one of our team members. We're here to help with any questions or support you might need.
 
-<div className='max-w-fit'>
+<div className='flex flex-col gap-3 max-w-fit'>
   <Promotion>Chat with our team now!</Promotion>
+  <LinkedInPromotion>Message us on LinkedIn</LinkedInPromotion>
+  <MessengerPromotion>Message us on Messenger</MessengerPromotion>
 </div>
 
 Whether you're looking for advice, have suggestions, or just want to chat, we offer several ways to connect. We look forward to hearing from you!
