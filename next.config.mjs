@@ -5,6 +5,17 @@ const withMDX = createMDX();
 /** @type {import('next').NextConfig} */
 const config = {
   reactStrictMode: true,
+  // aiux.rezza.io is the site's address; links to the old one keep working.
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'ai-ux.rezza.io' }],
+        destination: 'https://aiux.rezza.io/:path*',
+        permanent: true,
+      },
+    ];
+  },
   webpack(config) {
     const allowedSvgRegex = /components\/icons\/.+\.svg$/;
 

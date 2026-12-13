@@ -33,6 +33,9 @@ export default async function Page({ params }: PageProps) {
   );
 }
 
+// Every page is prerendered, so any other path is a plain 404.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return source.generateParams();
 }

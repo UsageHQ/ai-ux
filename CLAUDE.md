@@ -20,7 +20,7 @@ npm run start        # Start production server
 ## Architecture Overview
 
 ### Framework Stack
-- **Next.js 14**: React framework with SSG capabilities
+- **Next.js 16**: React framework with SSG capabilities
 - **Nextra**: Documentation theme built on Next.js
 - **TypeScript**: Type safety with relaxed strict mode
 - **Tailwind CSS**: Utility-first CSS framework
@@ -81,7 +81,7 @@ npm run start        # Start production server
 - Main theme configuration in `theme.config.jsx`
 - Custom layout wrapper in `components/layout.tsx`
 - Global styles in `global.css`
-- Social cards generated via `pages/api/og.tsx`
+- Social card generated at build time by `app/og/route.tsx`, served at `/og`
 
 ## Code Patterns
 
