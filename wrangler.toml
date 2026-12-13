@@ -1,4 +1,5 @@
 name = "ai-ux"
+account_id = "5b87430bf46e052af1add4e318b572a0"
 main = ".open-next/worker.js"
 compatibility_date = "2025-04-01"
 compatibility_flags = ["nodejs_compat"]
@@ -7,6 +8,11 @@ compatibility_flags = ["nodejs_compat"]
 directory = ".open-next/assets"
 binding = "ASSETS"
 
+[[routes]]
+pattern = "aiux.rezza.io"
+custom_domain = true
+
+# Redirects to aiux.rezza.io (next.config.mjs)
 [[routes]]
 pattern = "ai-ux.rezza.io"
 custom_domain = true

@@ -1,28 +1,28 @@
 {
   "type": "module",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
     "start": "next start",
     "postinstall": "fumadocs-mdx",
-    "cf:build": "opennextjs-cloudflare build",
-    "cf:dev": "opennextjs-cloudflare build && wrangler dev",
-    "cf:deploy": "opennextjs-cloudflare build && wrangler deploy"
+    "cf:build": "opennextjs-cloudflare build && opennextjs-cloudflare populateCache local",
+    "cf:dev": "bun run cf:build && wrangler dev",
+    "cf:deploy": "bun run cf:build && wrangler deploy"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.0",
     "@svgr/webpack": "^8.1.0",
     "crisp-sdk-web": "^1.0.22",
-    "fumadocs-core": "15.7.7",
-    "fumadocs-mdx": "11.8.2",
-    "fumadocs-ui": "15.7.7",
+    "fumadocs-core": "16.18.4",
+    "fumadocs-mdx": "14.3.2",
+    "fumadocs-ui": "16.18.4",
     "lucide-react": "^0.542.0",
-    "next": "^15.5.18",
+    "next": "^16.5.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.19.8",
+    "@opennextjs/cloudflare": "^1.21.0",
     "@tailwindcss/postcss": "^4.1.12",
     "@types/mdx": "^2.0.13",
     "@types/node": "24.3.0",
@@ -32,6 +32,6 @@
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.12",
     "typescript": "^5.9.2",
-    "wrangler": "^4.90.0"
+    "wrangler": "^4.173.1"
   }
 }

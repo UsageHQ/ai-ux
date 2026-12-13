@@ -1,5 +1,5 @@
 import './global.css';
-import { RootProvider } from 'fumadocs-ui/provider';
+import { RootProvider } from 'fumadocs-ui/provider/next';
 import { Inter } from 'next/font/google';
 import type { Metadata } from 'next';
 import Script from 'next/script';
@@ -18,11 +18,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'UI pattern library for Generative AI product - Usage.so',
     description: 'A comprehensive guides for designing UX for AI-powered products',
-    url: 'https://ai-ux.rezza.io',
+    url: 'https://aiux.rezza.io',
     siteName: 'Rezza',
     images: [
       {
-        url: 'https://ai-ux.rezza.io/og',
+        url: 'https://aiux.rezza.io/og',
         width: 1200,
         height: 630,
       },
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['https://ai-ux.rezza.io/og'],
+    images: ['https://aiux.rezza.io/og'],
   },
   icons: {
     icon: '/favicon.ico',
